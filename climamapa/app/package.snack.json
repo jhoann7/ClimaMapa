@@ -1,9 +1,0 @@
-{
-  "dependencies": {
-    "@react-native-async-storage/async-storage": "2.2.0",
-    "expo-constants": "*",
-    "expo-location": "~56.0.26",
-    "expo-notifications": "~56.0.26",
-    "react-native-maps": "*"
-  }
-}
